@@ -10,10 +10,6 @@ from pytest_mock import MockerFixture
 import prometheuspvesd.exception
 from prometheuspvesd.config import Config
 
-pytest_plugins = [
-    "prometheuspvesd.test.fixtures.fixtures",
-]
-
 
 @pytest.fixture(autouse=True)
 def _no_filesystem_side_effects(mocker: MockerFixture) -> None:

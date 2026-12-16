@@ -6,10 +6,6 @@ import pytest
 
 from prometheuspvesd.model import Host
 
-pytest_plugins = [
-    "prometheuspvesd.test.fixtures.fixtures",
-]
-
 
 @pytest.mark.parametrize(
     "test_input,expected",

@@ -9,10 +9,6 @@ from pytest_mock import MockerFixture
 from prometheuspvesd.client import ProxmoxClient
 from prometheuspvesd.config import Config
 
-pytest_plugins = [
-    "prometheuspvesd.test.fixtures.fixtures",
-]
-
 
 @pytest.mark.parametrize(
     "test_input",

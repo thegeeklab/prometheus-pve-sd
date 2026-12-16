@@ -106,9 +106,8 @@ class PrometheusSD:
             self.log.sysexit_with_message(str(e))
 
         try:
-            self.log.update_logger(
-                config.config["logging"]["level"], config.config["logging"]["format"]
-            )
+            self.log.set_level(config.config["logging"]["level"])
+            self.log._configure(config.config["logging"]["format"])
         except ValueError as e:
             self.log.sysexit_with_message(f"Can not set log level.\n{e!s}")
 

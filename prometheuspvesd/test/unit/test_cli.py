@@ -18,10 +18,6 @@ from prometheuspvesd.exception import APIError
 from prometheuspvesd.logger import Log
 from prometheuspvesd.model import HostList
 
-pytest_plugins = [
-    "prometheuspvesd.test.fixtures.fixtures",
-]
-
 
 def test_cli_required_error(mocker: MockerFixture, capsys: CaptureFixture[str]) -> None:
     mocker.patch.object(ProxmoxClient, "_auth", return_value=mocker.create_autospec(ProxmoxAPI))
@@ -118,7 +114,7 @@ def test_cli_config_error(mocker: MockerFixture, capsys: CaptureFixture[str]) ->
 
 
 def test_cli_log_error(mocker: MockerFixture, capsys: CaptureFixture[str]) -> None:
-    mocker.patch.object(Log, "update_logger", side_effect=ValueError("Dummy Loglevel Exception"))
+    mocker.patch.object(Log, "set_level", side_effect=ValueError("Dummy Loglevel Exception"))
     mocker.patch.object(ProxmoxClient, "_auth", return_value=mocker.create_autospec(ProxmoxAPI))
     mocker.patch.object(PrometheusSD, "_fetch", return_value=True)
 
