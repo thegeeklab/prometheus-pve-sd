@@ -93,17 +93,17 @@ def test_log_level_is_respected(capsys: CaptureFixture[str]) -> None:
     assert "e" in err
 
 
-def test_update_logger_reconfigures_level_and_format(capsys: CaptureFixture[str]) -> None:
+def test_set_level(capsys: CaptureFixture[str]) -> None:
     log = _make_log("console", level=logging.WARNING)
     log.logger.debug("hidden")
     out, err = capsys.readouterr()
     assert "hidden" not in out and "hidden" not in err
 
-    log.update_logger(logging.DEBUG, "simple")
+    log.set_level(logging.DEBUG)
     log.logger.debug("shown")
 
     _, err = capsys.readouterr()
-    assert err == "shown\n"
+    assert err == f"{Fore.BLUE}{Style.BRIGHT}[DEBUG]{RESET} shown\n"
 
 
 @pytest.mark.parametrize(

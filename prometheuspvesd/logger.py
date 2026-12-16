@@ -115,10 +115,6 @@ class Log:
         """Set log level."""
         self.logger.setLevel(s)
 
-    def update_logger(self, level: int | str, log_format: str) -> None:
-        self.logger.setLevel(level)
-        self._configure(log_format)
-
     def sysexit(self, code: int = 1) -> NoReturn:
         """Exit running program with given exit code."""
         sys.exit(code)
