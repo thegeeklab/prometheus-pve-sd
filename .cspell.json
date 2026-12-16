@@ -37,7 +37,8 @@
     "poolid",
     "hostnames",
     "levelname",
-    "levelno"
+    "levelno",
+    "Tailscale"
   ],
   "ignorePaths": [
     ".woodpecker",
