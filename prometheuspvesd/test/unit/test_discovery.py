@@ -14,10 +14,6 @@ from prometheuspvesd.exception import APIError
 from prometheuspvesd.model import HostList
 from prometheuspvesd.test.unit.test_types import LogContextFactory
 
-pytest_plugins = [
-    "prometheuspvesd.test.fixtures.fixtures",
-]
-
 
 def records_to_messages(records: Any) -> list[Any]:
     return [r.getMessage() for r in records]

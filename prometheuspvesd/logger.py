@@ -5,7 +5,7 @@ import copy
 import logging
 import os
 import sys
-from typing import Any
+from typing import Any, NoReturn
 
 import colorama
 from pythonjsonlogger.json import JsonFormatter
@@ -111,14 +111,20 @@ class Log:
             return logging.Formatter("%(message)s")
         return ConsoleFormatter()
 
+    def set_level(self, s: str | int) -> None:
+        """Set log level."""
+        self.logger.setLevel(s)
+
     def update_logger(self, level: int | str, log_format: str) -> None:
         self.logger.setLevel(level)
         self._configure(log_format)
 
-    def sysexit(self, code: int = 1) -> None:
+    def sysexit(self, code: int = 1) -> NoReturn:
+        """Exit running program with given exit code."""
         sys.exit(code)
 
-    def sysexit_with_message(self, msg: str, code: int = 1) -> None:
+    def sysexit_with_message(self, msg: Any, code: int = 1) -> NoReturn:
+        """Exit running program with given exit code and message."""
         self.logger.critical(str(msg))
         self.sysexit(code)
 

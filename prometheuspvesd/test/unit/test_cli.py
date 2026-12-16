@@ -18,10 +18,6 @@ from prometheuspvesd.exception import APIError
 from prometheuspvesd.logger import Log
 from prometheuspvesd.model import HostList
 
-pytest_plugins = [
-    "prometheuspvesd.test.fixtures.fixtures",
-]
-
 
 def test_cli_required_error(mocker: MockerFixture, capsys: CaptureFixture[str]) -> None:
     mocker.patch.object(ProxmoxClient, "_auth", return_value=mocker.create_autospec(ProxmoxAPI))
