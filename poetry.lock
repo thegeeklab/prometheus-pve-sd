@@ -447,14 +447,14 @@ files = [
 
 [[package]]
 name = "environs"
-version = "15.3.0"
+version = "15.3.1"
 description = "simplified environment variable parsing"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "environs-15.3.0-py3-none-any.whl", hash = "sha256:80794a1be55c6706fbceec1d5f52339ce981227d24c71dae02e4fd022686c63e"},
-    {file = "environs-15.3.0.tar.gz", hash = "sha256:e58b0b6c3e3e181c9d2488f98cdc2e8533c94e9b92431e04efd7affc1ffee8b6"},
+    {file = "environs-15.3.1-py3-none-any.whl", hash = "sha256:1a69895a6afb8ac8c851ff784abd7cc6ee1d6f154092f69d72fd41e8d18361f9"},
+    {file = "environs-15.3.1.tar.gz", hash = "sha256:f2be70057153b43c488d572158f9389f883ff49614d98c734e5a9eb401980372"},
 ]
 
 [package.dependencies]
@@ -1289,4 +1289,4 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11.0"
-content-hash = "6eed688856fcf8482dc765a22b314c8130455b3aca520b255493907c5f270203"
+content-hash = "c916ad5dcf1fbcc159a4b1384866ade07fddeb6cf5fbf02e399d7c512041d17b"
