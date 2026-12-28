@@ -1227,14 +1227,14 @@ files = [
 
 [[package]]
 name = "types-jsonschema"
-version = "4.26.0.20261220"
+version = "4.26.0.20261224"
 description = "Typing stubs for jsonschema"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "types_jsonschema-4.26.0.20261220-py3-none-any.whl", hash = "sha256:00cf3bb9c38d969e0c467a8679d7f85cc1dd0a1054b6e15ed98aad461ec1cf3e"},
-    {file = "types_jsonschema-4.26.0.20261220.tar.gz", hash = "sha256:3fd93d54ea2883f3a059b658f5c7e1a4e6d8fd837fbc8e8dd08215061b85390b"},
+    {file = "types_jsonschema-4.26.0.20261224-py3-none-any.whl", hash = "sha256:faaa88682c9d07540199c5b20f1ebeab11e826e3aa4448c8963c3b386929947a"},
+    {file = "types_jsonschema-4.26.0.20261224.tar.gz", hash = "sha256:321740e318035b9321dd2eeff88e4314c1c8ccedcc7f339f6012394eefe5462f"},
 ]
 
 [package.dependencies]
@@ -1289,4 +1289,4 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11.0"
-content-hash = "c916ad5dcf1fbcc159a4b1384866ade07fddeb6cf5fbf02e399d7c512041d17b"
+content-hash = "1a4d0f67800da24f8b47d47b29130490b9e86d9832d7d7a1a90a554c1be35a2f"
