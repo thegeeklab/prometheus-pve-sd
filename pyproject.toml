@@ -55,7 +55,7 @@ toml = "0.10.2"
 mypy = "2.5.0"
 types-requests = "2.33.0.20261030"
 types-colorama = "0.4.15.20261216"
-types-jsonschema = "4.26.0.20261220"
+types-jsonschema = "4.26.0.20261224"
 types-appdirs = "1.4.3.5"
 
 [tool.poetry-dynamic-versioning]
